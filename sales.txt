@@ -1,0 +1,20 @@
+Client Name: arham
+Contact: 29239393933
+Purchased: toyota 2013 land
+Price: $0.00
+-----------------------------
+Client Name: arham
+Contact: 03147147714
+Purchased: toyota 2014 gti
+Price: $222233000.00
+-----------------------------
+Client Name: HUMNA
+Contact: 3324234324234
+Purchased: TOYOTA 2013 COROLLA
+Price: $3300000.00
+-----------------------------
+Client Name: ARHAM
+Contact: 23423423
+Purchased: TOYOTA 2014 COROLLA
+Price: $2000000.00
+-----------------------------

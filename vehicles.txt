@@ -1,0 +1,16 @@
+toyota
+2013
+corolla
+2.3e+06
+honda
+2014
+civic
+4.5e+06
+kia
+2019
+sportage
+6.4e+06
+hyundai
+2025
+sonata
+1.8e+07
